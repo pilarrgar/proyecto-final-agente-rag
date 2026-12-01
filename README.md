@@ -50,33 +50,33 @@ Importar ambos JSON en n8n, reasignar credenciales de Google Drive, Supabase y G
 
 ### Ejecución completa del canal chat, con recuperación vectorial.
 
-[02-chat](capturas/02-chat.png)
+[Workflow de chat](02-chat.png)
 
 ### Consulta válida: Lucas debe terminar el módulo de gastos; salida parcialmente truncada por PowerShell.
 
-![03-lucas](capturas/03-lucas.png)
+[Consulta sobre Lucas](03-lucas.png)
 
 ### Consulta sobre Roberto: el agente informa que no encontró información.
 
-![04-desconocido](capturas/04-desconocido.png)
+[Consulta desconocida](04-desconocido.png)
 
 ### Consulta de fecha: viernes, sin semana de referencia especificada.
 
-![05-fecha](capturas/05-fecha.png)
+[Consulta de fecha](05-fecha.png)
 
 ### Pregunta de seguimiento sin nombre: el agente identifica la tarea de Lucas.
 
-![06-memoria](capturas/06-memoria.png)
+[Memoria conversacional](06-memoria.png)
 
 ### Mensaje vacío: rechazo controlado con error de entrada.
 
-![07-validacion](capturas/07-validacion.png)
+[Validación de entrada](07-validacion.png)
 
 ### Consulta por formulario: Cynthia debe realizar pruebas funcionales el jueves.
 
-![08-formulario](capturas/08-formulario.png)
+[Consulta por formulario](08-formulario.png)
 
 ### Ejecución completa del canal formulario.
 
-![09-flujo-formulario](capturas/09-flujo-formulario.png)
+[Workflow de formulario](09-flujo-formulario.png)
 
