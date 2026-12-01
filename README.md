@@ -46,11 +46,11 @@ Importar ambos JSON en n8n, reasignar credenciales de Google Drive, Supabase y G
 
 ### Ejecución de ingesta documental: nodos conectados y en verde.
 
-![01-ingesta](capturas/01-ingesta.png)
+[Ingesta de documentos](01-ingesta.png)
 
 ### Ejecución completa del canal chat, con recuperación vectorial.
 
-![02-chat](capturas/02-chat.png)
+[02-chat](capturas/02-chat.png)
 
 ### Consulta válida: Lucas debe terminar el módulo de gastos; salida parcialmente truncada por PowerShell.
 
